@@ -1,0 +1,14 @@
+*.app/
+.build/
+build/
+dist/
+backups/
+.DS_Store
+*.o
+config.json
+account.txt
+latest.txt
+*.log
+.env*
+*.zip
+*.bak
